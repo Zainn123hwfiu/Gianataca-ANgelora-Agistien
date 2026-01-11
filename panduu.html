@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Buat Gianataca Angelora ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', cursive;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background: linear-gradient(270deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+    background-size: 800% 800%;
+    animation: gradientMove 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.hidden { display: none; }
+
+/* ===== BACKGROUND ANIMATION (FAST) ===== */
+#bg-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.bg-love {
+    position: absolute;
+    font-size: 28px;
+    opacity: 0.5;
+    animation: floatLove 6s linear infinite;
+}
+
+@keyframes floatLove {
+    from { transform: translateY(110vh) scale(0.6); opacity: 0; }
+    to { transform: translateY(-120px) scale(1.2); opacity: 0.6; }
+}
+
+.petal {
+    position: absolute;
+    font-size: 26px;
+    opacity: 0.7;
+    animation: fallPetal 7s linear infinite;
+}
+
+@keyframes fallPetal {
+    from { transform: translateY(-100px) rotate(0deg); }
+    to { transform: translateY(110vh) rotate(360deg); }
+}
+
+.sparkle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 1.5s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+    0%,100% { opacity: 0.2; transform: scale(0.3); }
+    50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* ===== UI LAYER ===== */
+#ui {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    max-width: 500px; /* Batas lebar konten */
+}
+
+#surat {
+    cursor: pointer;
+    background: rgba(255,255,255,0.95);
+    color: #ff4d6d;
+    padding: 40px 20px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(255,0,100,0.4);
+    animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* ===== BUTTONS ===== */
+.action-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 18px; /* Ukuran standard hp */
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(255,77,109,0.4);
+    transition: 0.3s;
+    animation: fadeIn 0.5s ease;
+}
+
+.action-btn:hover {
+    transform: scale(1.1);
+}
+
+.btn-secondary {
+    background: #ffffff;
+    color: #ff4d6d;
+}
+
+.btn-engga {
+    background: #6c757d;
+    margin-left: 10px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== FINAL PAGE STYLING ===== */
+#romantis {
+    font-size: 18px; /* Disesuaikan untuk mobile */
+    line-height: 1.6;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    animation: fadeIn 1.5s ease forwards;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    font-family: 'Pacifico', cursive;
+    font-size: 26px; /* Disesuaikan untuk mobile */
+    color: #ff4d6d;
+    text-shadow: 0 0 10px #ffffff;
+    display: inline-block;
+    animation: heartBeat 1.5s infinite;
+}
+
+@keyframes heartBeat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.love-btn { font-size: 45px; margin: 10px; cursor: pointer; display: inline-block; }
+.love-btn.clicked { opacity: 0.4; filter: grayscale(1); }
+
+.mini-love {
+    position: absolute;
+    font-size: 18px;
+    animation: miniPop 0.8s ease forwards;
+    z-index: 11;
+}
+
+@keyframes miniPop {
+    0% { transform: scale(0); opacity: 1; }
+    100% { transform: translateY(-40px) scale(1.3); opacity: 0; }
+}
+
+/* ===== MEDIA QUERIES UNTUK HP ===== */
+@media screen and (max-width: 480px) {
+    #surat h2 { font-size: 18px; }
+    #surat p { font-size: 12px; }
+    #romantis { font-size: 16px; padding: 15px; }
+    .highlight { font-size: 22px; }
+    .action-btn { padding: 10px 20px; font-size: 16px; }
+    .love-btn { font-size: 40px; margin: 5px; }
+}
+</style>
+</head>
+<body>
+
+<div id="bg-animation"></div>
+
+<div id="ui">
+    <div id="surat" onclick="bukaSurat()">
+        <h2>💌 Ada Sesuatu Nih Buat Kamu 💌</h2>
+        <p style="font-size: 14px; margin-top: 10px;">(Klik untuk buka)</p>
+    </div>
+
+    <div id="lovePage" class="hidden">
+        <h2 style="margin-bottom: 10px;">Tekan 4 Love ya ❤️</h2>
+        <div>
+            <span class="love-btn" onclick="klikLove(event)">❤️</span>
+            <span class="love-btn" onclick="klikLove(event)">❤️</span>
+            <span class="love-btn" onclick="klikLove(event)">❤️</span>
+            <span class="love-btn" onclick="klikLove(event)">❤️</span>
+        </div>
+        <button id="nextBtn" class="action-btn hidden" onclick="keHalamanFinal()">Lanjut Sayang ✨</button>
+    </div>
+
+    <div id="finalPage" class="hidden">
+        <div id="romantis">
+            Hii <b>Angelora</b> sayang 💕<br><br>
+            Makasih ya udah dateng ke hidup aku<br>
+            dan buat semuanya lebih berwarna,<br>
+            Aku sengaja buat coding ini spesial buat kamu,<br>
+            Meskipun sederhana tapi aku buatnya<br>
+            <span class="highlight">dengan sepenuh hati ❤️</span>
+        </div>
+        
+        <div id="opsiLanjut" class="hidden">
+            <button id="tanyaBtn" class="action-btn btn-secondary" onclick="tampilWA()">Mau lanjut!</button>
+            <button id="enggaBtn" class="action-btn btn-engga" onclick="pencetEngga()">Engga</button>
+        </div>
+        
+        <button id="waBtn" class="action-btn hidden" onclick="kirimWA()">Chat Aku Ya! 📱</button>
+    </div>
+</div>
+
+<audio id="musik" loop autoplay>
+    <source src="musik.mp3.mp3" >
+</audio>
+
+<script>
+// Logic JavaScript tetap sama sesuai permintaan Anda
+const bg = document.getElementById("bg-animation");
+const nextBtn = document.getElementById("nextBtn");
+const tanyaBtn = document.getElementById("tanyaBtn");
+const waBtn = document.getElementById("waBtn");
+const opsiLanjut = document.getElementById("opsiLanjut");
+const enggaBtn = document.getElementById("enggaBtn");
+
+function spawnBg(className, content = "") {
+    const el = document.createElement("div");
+    el.className = className;
+    el.innerHTML = content;
+    el.style.left = Math.random() * window.innerWidth + "px";
+    bg.appendChild(el);
+    setTimeout(() => el.remove(), 8000);
+}
+
+setInterval(() => spawnBg("bg-love", "❤️"), 500);
+setInterval(() => spawnBg("petal", "🌸"), 700);
+setInterval(() => {
+    const s = document.createElement("div");
+    s.className = "sparkle";
+    s.style.left = Math.random() * window.innerWidth + "px";
+    s.style.top = Math.random() * window.innerHeight + "px";
+    bg.appendChild(s);
+    setTimeout(() => s.remove(), 1500);
+}, 200);
+
+let loveCount = 0;
+
+function bukaSurat() {
+    document.getElementById("surat").classList.add("hidden");
+    document.getElementById("lovePage").classList.remove("hidden");
+    document.getElementById("musik").play();
+}
+
+function klikLove(e) {
+    const btn = e.target;
+    if (btn.classList.contains("clicked")) return;
+    btn.classList.add("clicked");
+    loveCount++;
+
+    for (let i = 0; i < 5; i++) {
+        const mini = document.createElement("div");
+        mini.className = "mini-love";
+        mini.innerHTML = "❤️";
+        mini.style.left = btn.getBoundingClientRect().left + Math.random() * 40 + "px";
+        mini.style.top = btn.getBoundingClientRect().top + "px";
+        document.body.appendChild(mini);
+        setTimeout(() => mini.remove(), 800);
+    }
+
+    if (loveCount === 4) nextBtn.classList.remove("hidden");
+}
+
+function keHalamanFinal() {
+    document.getElementById("lovePage").classList.add("hidden");
+    document.getElementById("finalPage").classList.remove("hidden");
+    
+    setTimeout(() => {
+        opsiLanjut.classList.remove("hidden");
+    }, 5000);
+}
+
+function pencetEngga() {
+    enggaBtn.style.display = "none";
+}
+
+function tampilWA() {
+    opsiLanjut.classList.add("hidden");
+    waBtn.classList.remove("hidden");
+}
+
+function kirimWA() {
+    const pesan = encodeURIComponent("Mau lanjut bangettt sayang! Makasih ya kodenya lucu banget :)");
+    window.location.href = `https://wa.me/6289669167565?text=${pesan}`;
+}
+</script>
+
+</body>
+</html>
